@@ -26,8 +26,7 @@ body:
         What GitHub product/feature area is your Accessibility post related to? (If applicable)
       options:
         - Actions
-        - API
-        - Apps
+        - APIs and Webhooks
         - Code Scanning
         - Code Search and Navigation
         - Code Security
@@ -59,7 +58,6 @@ body:
         - UI/UX
         - Visual Studio
         - VSCode
-        - Webhooks
         - Wiki
         - Other
   validations:
